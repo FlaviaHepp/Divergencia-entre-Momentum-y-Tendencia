@@ -83,3 +83,58 @@ Implica:
 
 ## 👤Autora
 Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
+
+***
+🐂 **El precio sigue subiendo… pero el momentum ya no lo acompaña. ¿Bull trap en formación?**
+
+Hay momentos en el mercado donde todo parece alineado:
+
+📈 Tendencia alcista clara (SMA 50 > SMA 200)
+💰 Precios haciendo nuevos máximos
+
+Pero debajo de la superficie… algo cambia.
+
+---
+
+⚠️ El detalle clave:
+
+👉 El **RSI empieza a hacer máximos cada vez más bajos**
+👉 Mientras el **precio sigue subiendo**
+
+💡 Esto es una **divergencia bajista de momentum**.
+
+---
+
+🧠 ¿Qué significa realmente?
+
+* La fuerza compradora se está debilitando
+* Cada nuevo máximo tiene menos convicción
+* El mercado sigue subiendo… pero con menos “energía”
+
+---
+
+🚨 Este patrón suele anticipar:
+
+✔️ Agotamiento de tendencia
+✔️ Falsos breakouts
+✔️ Posibles **bull traps**
+
+---
+
+📉 Insight clave:
+**Las tendencias no mueren cuando el precio cae…
+mueren cuando pierden momentum.**
+
+---
+
+🔍 En este análisis detecté sectores donde:
+
+* La tendencia sigue siendo alcista
+* Pero el momentum ya muestra señales de fatiga
+
+---
+
+En trading, lo importante no es solo ver la tendencia…
+sino detectar cuándo empieza a fallar.
+
+#Trading #Quant #DataScience #Momentum #RSI #BullTrap #AnálisisTécnico #Finanzas
